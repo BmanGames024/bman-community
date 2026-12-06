@@ -1,8 +1,20 @@
 {
   "format": "bman-community-index",
   "version": 1,
-  "updated": "2026-12-06 00:58:02",
+  "updated": "2026-12-06 00:58:09",
   "collections": [
+    {
+      "id": "fight-night-fighting-games-99eca7d6",
+      "name": "Fight Night: Fighting Games",
+      "description": "Versus mode all night: Street Fighter, Tekken, Soulcalibur, Mortal Kombat, Marvel vs. Capcom, Injustice, King of Fighters, BlazBlue and more.",
+      "games": 14,
+      "size": 105408118602,
+      "shared": "2026-12-06 00:58:08",
+      "updated": "2026-12-06 00:58:08",
+      "app_version": "1.87",
+      "themes": 0,
+      "gamerpics": 0
+    },
     {
       "id": "couch-co-op-night-6cbcdea3",
       "name": "Couch Co-op Night",

@@ -1,8 +1,20 @@
 {
   "format": "bman-community-index",
   "version": 1,
-  "updated": "2026-12-06 00:58:32",
+  "updated": "2026-12-06 00:58:39",
   "collections": [
+    {
+      "id": "og-xbox-legends-02f6bb81",
+      "name": "OG Xbox Legends",
+      "description": "The original Xbox's best: Halo 2, Knights of the Old Republic, Fable, Ninja Gaiden Black, Jet Set Radio Future, Morrowind, Splinter Cell Chaos Theory and more.",
+      "games": 17,
+      "size": 49860877783,
+      "shared": "2026-12-06 00:58:37",
+      "updated": "2026-12-06 00:58:37",
+      "app_version": "1.87",
+      "themes": 0,
+      "gamerpics": 0
+    },
     {
       "id": "lights-off-horror-on-360-914bad96",
       "name": "Lights Off: Horror on 360",

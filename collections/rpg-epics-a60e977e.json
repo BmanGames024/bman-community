@@ -1,0 +1,320 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:58:52",
+  "collection": {
+    "name": "RPG Epics",
+    "description": "Hundreds of hours of role-playing: Skyrim, Oblivion, Fallout, Mass Effect, Dragon Age, Dark Souls, Lost Odyssey and more. Clear your calendar.",
+    "created": "2026-12-06 00:56:43",
+    "updated": "2026-12-06 00:56:43",
+    "games": [
+      {
+        "name": "The Elder Scrolls V Skyrim [PAL][NTSCU][ENG].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 8365620775,
+        "date": "1617916877",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "The Elder Scrolls Oblivion IV GOTY [PAL][NTSCU][DVD1][ENG].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 6932410334,
+        "date": "1617916133",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "The Elder Scrolls Oblivion IV GOTY [PAL][NTSCU][DVD2][ENG].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7200222116,
+        "date": "1617916281",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Fallout 3 GOTY [PAL][NTSCU][DVD1][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 7006462287,
+        "date": "1617562465",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Fallout 3 GOTY [PAL][NTSCU][DVD2][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6801363769,
+        "date": "1617562717",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Fallout New Vegas Ultimate [PAL][NTSCU][DVD1][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 7076779700,
+        "date": "1617562865",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Fallout New Vegas Ultimate [PAL][NTSCU][DVD2][SPA,ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6973751554,
+        "date": "1617563028",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Mass Effect [RF].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6345720824,
+        "date": "1617662266",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Mass Effect 2 [RF][DVD1].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6925532490,
+        "date": "1617662267",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Mass Effect 2 [RF][DVD2].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 6888484173,
+        "date": "1617727979",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Mass Effect 3 [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_4",
+        "size": 9000193973,
+        "date": "1617728504",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Mass Effect 3 [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_4",
+        "size": 9000193973,
+        "date": "1617728411",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dragon Age Origin Ultimate Edition [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8073123004,
+        "date": "1617531191",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dragon Age Origin Ultimate Edition [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8073122999,
+        "date": "1617531750",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dark Souls [NTSCU][NTSCJ].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8582764153,
+        "date": "1617456136",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dark Souls II Scholar of the First Sin [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6961706729,
+        "date": "1617455563",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dark Souls II Scholar of the First Sin [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7291548684,
+        "date": "1617456333",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Lost Oddisey [RF][DVD1].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6808939871,
+        "date": "1617658311",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Lost Oddisey [RF][DVD2].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6843819301,
+        "date": "1617658344",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Lost Oddisey [RF][DVD3].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6760596606,
+        "date": "1617658455",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Lost Oddisey [RF][DVD4].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6750208634,
+        "date": "1617658574",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Blue Dragon [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6977869385,
+        "date": "1617336695",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Blue Dragon [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7016840514,
+        "date": "1617336683",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Blue Dragon [RF][DVD3].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6971805205,
+        "date": "1617336795",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Fable 2 GOTY [RF][En,Pl,Hu,Kr,Cz,Sk,Ch].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6667123666,
+        "date": "1617560695",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Kingdoms of Amalur Reckoning [RF].rar",
+        "archive_identifier": "XBOX_360_3",
+        "size": 9000193997,
+        "date": "1617653595",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "The Witcher 2 Assassins of Kings GOTY [NTSCU][DVD1].zip",
+        "archive_identifier": "XBOX_360_6",
+        "size": 7295600938,
+        "date": "1617968868",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "The Witcher 2 Assassins of Kings GOTY [NTSCU][DVD2].zip",
+        "archive_identifier": "XBOX_360_6",
+        "size": 7355176085,
+        "date": "1617969007",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Tales of Vesperia [NTSCU][NTSCJ].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 6843387815,
+        "date": "1617913286",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dragons Dogma Dark Erisen [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6705496067,
+        "date": "1617533646",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dragons Dogma Dark Erisen [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6800147610,
+        "date": "1617533497",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Final Fantay 13 [PAL][NTSCU][DVD1].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8073122971,
+        "date": "1617565524",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Final Fantay 13 [PAL][NTSCU][DVD2].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8073122971,
+        "date": "1617565401",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Final Fantay 13 [PAL][NTSCU][DVD3].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8073122966,
+        "date": "1617581977",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      }
+    ]
+  }
+}

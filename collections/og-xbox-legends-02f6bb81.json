@@ -1,0 +1,167 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:58:37",
+  "collection": {
+    "name": "OG Xbox Legends",
+    "description": "The original Xbox's best: Halo 2, Knights of the Old Republic, Fable, Ninja Gaiden Black, Jet Set Radio Future, Morrowind, Splinter Cell Chaos Theory and more.",
+    "created": "2026-12-06 00:56:34",
+    "updated": "2026-12-06 00:56:34",
+    "games": [
+      {
+        "name": "Halo.1.Combat.Evolved.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 3604958356,
+        "date": "1661640836",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Halo.2.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 2961963396,
+        "date": "1661632668",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Star.Wars.Knights.of.The.Old.Republic.1.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcxpt2-xbox-ztm",
+        "size": 2366998643,
+        "date": "1662568204",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Star.Wars.Knights.of.The.Old.Republic.2.The.Sith.Lords.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcxpt2-xbox-ztm",
+        "size": 2720869709,
+        "date": "1662570463",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Fable.The.Lost.Chapters.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 2817941817,
+        "date": "1661520834",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Ninja.Gaiden.Black.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 5133800527,
+        "date": "1662169860",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "JSRF.Jet.Set.Radio.Future.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 1631761482,
+        "date": "1661674251",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Elder.Scrolls.3.Morrowind.GOTY.Edition.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 656793503,
+        "date": "1661365605",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Tom.Clancys.Splinter.Cell.Chaos.Theory.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcxpt2-xbox-ztm",
+        "size": 4773971059,
+        "date": "1662620934",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Jade.Empire.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 5204029045,
+        "date": "1661688273",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Conker.Live.&.Reloaded.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 3252788807,
+        "date": "1661220002",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Burnout.3.Takedown.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 1650470376,
+        "date": "1661014106",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Psychonauts.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 3463601891,
+        "date": "1662243675",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Crimson.Skies.High.Road.To.Revenge.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 3362441086,
+        "date": "1661227311",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Panzer.Dragoon.Orta.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 1960514464,
+        "date": "1662213141",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "MechAssault.2.Lone.Wolf.RF-ZTM.rar",
+        "archive_identifier": "mxogcx-xbox-ztm",
+        "size": 2049670348,
+        "date": "1661847481",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Star.Wars.Battlefront.2.USA.XBOX-ZTM.rar",
+        "archive_identifier": "mxogcxpt2-xbox-ztm",
+        "size": 2248303274,
+        "date": "1662563476",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      }
+    ]
+  }
+}

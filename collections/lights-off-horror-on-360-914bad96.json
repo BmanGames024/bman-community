@@ -1,0 +1,221 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:58:31",
+  "collection": {
+    "name": "Lights Off: Horror on 360",
+    "description": "Survival horror and scares for late nights: Dead Space, Alan Wake, Resident Evil, Condemned, F.E.A.R., Silent Hill, Alien Isolation and more.",
+    "created": "2026-12-06 00:56:31",
+    "updated": "2026-12-06 00:56:31",
+    "games": [
+      {
+        "name": "Dead Space [NTSCU].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6359884158,
+        "date": "1617458823",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dead Space 2 [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7043402454,
+        "date": "1617458386",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dead Space 2 [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7040331116,
+        "date": "1617458904",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dead Space 3 [PAL][NTSCU][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 9000193994,
+        "date": "1617459264",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dead Space 3 [PAL][NTSCU][DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 9000193994,
+        "date": "1617458805",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Alan Wake [RF].rar",
+        "archive_identifier": "XBOX_360_1_OTHER",
+        "size": 6531506130,
+        "date": "1618140501",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Resident Evil 4 HD [NTSCU].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7311864266,
+        "date": "1617837768",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Resident Evil 5 [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7214065021,
+        "date": "1617837851",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Resident Evil  6 [RF][DVD1].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 8411365307,
+        "date": "1617837561",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Resident Evil  6 [RF][DVD2].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7174262362,
+        "date": "1617837495",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Resident Evil Revelations [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 8410262321,
+        "date": "1617838295",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Condemned Criminal Origins [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8069205634,
+        "date": "1617449891",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Condemned 2 Bloodshot [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7286355643,
+        "date": "1617449905",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "F.E.A.R [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8069205582,
+        "date": "1617538911",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "F.E.A.R 2 [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8069824375,
+        "date": "1617554632",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Silent Hill Homecoming [NTSCU][NTSCJ].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 6443938575,
+        "date": "1617886755",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Silent Hill Downpour [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7351258245,
+        "date": "1617886665",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Alien Isolation [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1_OTHER",
+        "size": 6050389235,
+        "date": "1618141228",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Alien Isolation [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_1_OTHER",
+        "size": 6432442917,
+        "date": "1618141599",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "The Evil Within [NTSCU].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7995469057,
+        "date": "1617917041",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Deadly Premonition [NTSCU].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6871386725,
+        "date": "1617460538",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Bioshock GOTY [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7047556037,
+        "date": "1617334274",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Bioshock GOTY [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7279086243,
+        "date": "1617334337",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      }
+    ]
+  }
+}

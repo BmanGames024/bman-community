@@ -1,0 +1,95 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:58:24",
+  "collection": {
+    "name": "Halo Complete",
+    "description": "Every Halo on the 360: Combat Evolved Anniversary, Halo 3, ODST, Reach, Halo 4, Halo Wars and Spartan Assault. All discs and English copies.",
+    "created": "2026-12-06 00:56:27",
+    "updated": "2026-12-06 00:56:27",
+    "games": [
+      {
+        "name": "Halo Combat Evolved Anniversary [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 9000194006,
+        "date": "1617610998",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo 3 [RF][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6619035549,
+        "date": "1617588778",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo 3 ODST [RF][DVD1][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6921431490,
+        "date": "1617588515",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo 3 ODST [RF][DVD2][ENG,SPA,MEX].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8069824407,
+        "date": "1617588808",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo Reach [RF][ENG].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6376258638,
+        "date": "1617629859",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo 4 [RF][DVD1][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8001066941,
+        "date": "1617589242",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo 4 [RF][DVD2][SPA,ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 7696968627,
+        "date": "1617610480",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo Wars [RF].rar",
+        "archive_identifier": "XBOX_360_3",
+        "size": 8069824375,
+        "date": "1617629848",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo Spartan Assault.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 2411635184,
+        "date": "1618355823",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      }
+    ]
+  }
+}

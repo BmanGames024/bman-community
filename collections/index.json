@@ -1,8 +1,20 @@
 {
   "format": "bman-community-index",
   "version": 1,
-  "updated": "2026-12-06 00:58:54",
+  "updated": "2026-12-06 00:59:00",
   "collections": [
+    {
+      "id": "xbox-360-hall-of-fame-de8830c1",
+      "name": "Xbox 360 Hall of Fame",
+      "description": "The 360's all-time greats in one place: the games that defined the console. Region-free or US copies where available, all discs included.",
+      "games": 27,
+      "size": 199802255318,
+      "shared": "2026-12-06 00:58:58",
+      "updated": "2026-12-06 00:58:58",
+      "app_version": "1.87",
+      "themes": 0,
+      "gamerpics": 0
+    },
     {
       "id": "rpg-epics-a60e977e",
       "name": "RPG Epics",

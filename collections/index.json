@@ -1,8 +1,20 @@
 {
   "format": "bman-community-index",
   "version": 1,
-  "updated": "2026-12-06 00:58:09",
+  "updated": "2026-12-06 00:58:18",
   "collections": [
+    {
+      "id": "gears-of-war-saga-7f5cc302",
+      "name": "Gears of War Saga",
+      "description": "The whole Gears story on 360: Gears of War, 2, 3 and Judgment. Chainsaw bayonets not included.",
+      "games": 4,
+      "size": 34139442619,
+      "shared": "2026-12-06 00:58:16",
+      "updated": "2026-12-06 00:58:16",
+      "app_version": "1.87",
+      "themes": 0,
+      "gamerpics": 0
+    },
     {
       "id": "fight-night-fighting-games-99eca7d6",
       "name": "Fight Night: Fighting Games",

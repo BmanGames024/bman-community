@@ -1,0 +1,176 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:58:46",
+  "collection": {
+    "name": "Racing Garage",
+    "description": "Sim, arcade and open-world racing: Forza, Forza Horizon, Burnout Paradise, Need for Speed, Project Gotham, DiRT, GRID and more.",
+    "created": "2026-12-06 00:56:38",
+    "updated": "2026-12-06 00:56:38",
+    "games": [
+      {
+        "name": "Forza 4 [NTSCU][DVD1].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8294957687,
+        "date": "1617582974",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Forza 4 [NTSCU][DVD2].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8584896396,
+        "date": "1617583048",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Forza 3 Ultimate Collection [PAL][DVD1].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8073122983,
+        "date": "1617582558",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Forza 3 Ultimate Collection [PAL][DVD2].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8073122983,
+        "date": "1617582540",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Forza Horizon [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 9000193947,
+        "date": "1617583283",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Forza Horizon 2 [RF].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8438823691,
+        "date": "1617583399",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Burnout Paradise Ultimate Box [RF].iso.rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6743883979,
+        "date": "1617389859",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Need for Speed Most Wanted A Criterion Game [RF].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 8499326847,
+        "date": "1617802513",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Need for Speed Hot Pursuit [NTSCU][NTSCJ].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 7246454542,
+        "date": "1617802160",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Project Gotham Racing 4 [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7129964828,
+        "date": "1617833901",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Project Gotham Racing 3 [NTSCU].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7131959785,
+        "date": "1617834061",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "DiRT 3 Complete Edition [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 7794238493,
+        "date": "1617527538",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "GRID 2 [RF].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8516042962,
+        "date": "1617584331",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Split Second [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 6964502828,
+        "date": "1617909541",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Blur [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6932269915,
+        "date": "1617385411",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Midnight Club Los Angeles Complete Edition [RF].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 6937340818,
+        "date": "1617732844",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Ridge Racer 6 [PAL][NTSCU].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 6234754857,
+        "date": "1617838325",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Driver San Francisco [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8236303678,
+        "date": "1617533960",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      }
+    ]
+  }
+}

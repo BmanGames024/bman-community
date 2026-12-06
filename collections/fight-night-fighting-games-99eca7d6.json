@@ -1,0 +1,140 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:58:08",
+  "collection": {
+    "name": "Fight Night: Fighting Games",
+    "description": "Versus mode all night: Street Fighter, Tekken, Soulcalibur, Mortal Kombat, Marvel vs. Capcom, Injustice, King of Fighters, BlazBlue and more.",
+    "created": "2026-12-06 00:56:19",
+    "updated": "2026-12-06 00:56:19",
+    "games": [
+      {
+        "name": "Ultra Street Fighter IV [RF].zip",
+        "archive_identifier": "XBOX_360_6",
+        "size": 8470653756,
+        "date": "1617976139",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Street Fighter X Tekken [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7333461994,
+        "date": "1617911627",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Tekken Tag Tournament 2 [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 8609820476,
+        "date": "1617914075",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Tekken 6 [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7296105479,
+        "date": "1617913635",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Soul Calibur 4 [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 6810087805,
+        "date": "1617889718",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Soul Calibur 5 [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 8371774675,
+        "date": "1617890096",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Mortal Kombat Komplete Edition [RF].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 6926499483,
+        "date": "1617735768",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Injustice Gods Among Us Ultimate Edition [RF].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 8041931070,
+        "date": "1617634891",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Ultimate Marvel vs. Capcom 3 [RF].zip",
+        "archive_identifier": "XBOX_360_6",
+        "size": 7093711576,
+        "date": "1617975899",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dead or Alive 5 Ultimate [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8004939851,
+        "date": "1617459551",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "King of Fighters 13 [RF].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 7090238851,
+        "date": "1617653123",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Blazblue Continuum Shift Extend [NTSCU].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7311190679,
+        "date": "1617335890",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Persona 4 Arena Ultimax [RF].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 6963299977,
+        "date": "1617806887",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Virtua Fighter 5 [PAL][NTSCU].zip",
+        "archive_identifier": "XBOX_360_6",
+        "size": 7084402930,
+        "date": "1617996822",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      }
+    ]
+  }
+}

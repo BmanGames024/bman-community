@@ -1,8 +1,20 @@
 {
   "format": "bman-community-index",
   "version": 1,
-  "updated": "2026-12-06 00:59:00",
+  "updated": "2026-12-06 00:59:05",
   "collections": [
+    {
+      "id": "xbox-live-arcade-gems-e9751ebd",
+      "name": "Xbox Live Arcade Gems",
+      "description": "Small downloads, big games: the best of Xbox Live Arcade, from Braid and Limbo to Castle Crashers, Shadow Complex and Geometry Wars.",
+      "games": 20,
+      "size": 9192706180,
+      "shared": "2026-12-06 00:59:03",
+      "updated": "2026-12-06 00:59:03",
+      "app_version": "1.87",
+      "themes": 0,
+      "gamerpics": 0
+    },
     {
       "id": "xbox-360-hall-of-fame-de8830c1",
       "name": "Xbox 360 Hall of Fame",

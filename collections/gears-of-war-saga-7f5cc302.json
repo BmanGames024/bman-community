@@ -1,0 +1,50 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:58:16",
+  "collection": {
+    "name": "Gears of War Saga",
+    "description": "The whole Gears story on 360: Gears of War, 2, 3 and Judgment. Chainsaw bayonets not included.",
+    "created": "2026-12-06 00:56:23",
+    "updated": "2026-12-06 00:56:23",
+    "games": [
+      {
+        "name": "Gears of War [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8069205597,
+        "date": "1617585419",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Gears of War 2 [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8069849067,
+        "date": "1617584952",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Gears of War 3 [PAL][NTSCU].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 9000193976,
+        "date": "1617585161",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Gears of War Judgement [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 9000193979,
+        "date": "1617585173",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      }
+    ]
+  }
+}

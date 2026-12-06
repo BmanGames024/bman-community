@@ -1,8 +1,20 @@
 {
   "format": "bman-community-index",
   "version": 1,
-  "updated": "2026-11-14 21:02:11",
+  "updated": "2026-12-06 00:58:02",
   "collections": [
+    {
+      "id": "couch-co-op-night-6cbcdea3",
+      "name": "Couch Co-op Night",
+      "description": "Grab a second controller. Split-screen and same-couch co-op favourites, from Minecraft and Left 4 Dead to LEGO and Arcade brawlers.",
+      "games": 20,
+      "size": 117787842547,
+      "shared": "2026-12-06 00:58:00",
+      "updated": "2026-12-06 00:58:00",
+      "app_version": "1.87",
+      "themes": 0,
+      "gamerpics": 0
+    },
     {
       "id": "gta-d4b8a9bb",
       "name": "GTA",

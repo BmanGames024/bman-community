@@ -1,0 +1,194 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:58:00",
+  "collection": {
+    "name": "Couch Co-op Night",
+    "description": "Grab a second controller. Split-screen and same-couch co-op favourites, from Minecraft and Left 4 Dead to LEGO and Arcade brawlers.",
+    "created": "2026-12-06 00:56:12",
+    "updated": "2026-12-06 00:56:12",
+    "games": [
+      {
+        "name": "Minecraft Xbox 360 Edition.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 122210940,
+        "date": "1618357143",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Left 4 Dead 2 [RF].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6515828131,
+        "date": "1617655479",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Borderlands 2 GOTY [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8069741137,
+        "date": "1617386089",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Borderlands 2 GOTY [RF][DVD2][DLC].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6473538893,
+        "date": "1617385838",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Portal 2 [RF].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 6569175396,
+        "date": "1617808548",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Lego Star Wars The Complete Saga [RF].rar",
+        "archive_identifier": "XBOX_360_3",
+        "size": 8069824449,
+        "date": "1617657044",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Lego Marvel Super Heroes [RF].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 8339141525,
+        "date": "1617656528",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Gears of War 3 [PAL][NTSCU].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 9000193976,
+        "date": "1617585161",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Rayman Origins [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7976348231,
+        "date": "1617836896",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Rayman Legends [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 8089601036,
+        "date": "1617836677",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Resident Evil 5 [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7214065021,
+        "date": "1617837851",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Army of Two the 40th Day [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8073122953,
+        "date": "1617327706",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Castle Crashers.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 151002283,
+        "date": "1618353599",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Splosion Man.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 366125080,
+        "date": "1618378380",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "BattleBlock Theater.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 1285423099,
+        "date": "1618353310",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Trine 2.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 1199100196,
+        "date": "1618379165",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Earth Defense Force 2017 [PAL][NTSCU].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 7091525527,
+        "date": "1617536437",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dead Island GOTY [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8073122926,
+        "date": "1617457411",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Diablo III Ultimate Evil Edition [RF][ENG].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8489716199,
+        "date": "1617527554",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo 3 [RF][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6619035549,
+        "date": "1617588778",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      }
+    ]
+  }
+}

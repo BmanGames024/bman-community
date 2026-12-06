@@ -1,0 +1,257 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:58:58",
+  "collection": {
+    "name": "Xbox 360 Hall of Fame",
+    "description": "The 360's all-time greats in one place: the games that defined the console. Region-free or US copies where available, all discs included.",
+    "created": "2026-12-06 00:56:46",
+    "updated": "2026-12-06 00:56:46",
+    "games": [
+      {
+        "name": "Halo 3 [RF][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6619035549,
+        "date": "1617588778",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Gears of War 2 [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8069849067,
+        "date": "1617584952",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Mass Effect 2 [RF][DVD1].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6925532490,
+        "date": "1617662267",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Mass Effect 2 [RF][DVD2].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 6888484173,
+        "date": "1617727979",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Red Dead Redemtion GOTY [RF][DVD1].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 6802430843,
+        "date": "1617837055",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Red Dead Redemtion GOTY [RF][DVD2].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 6889699937,
+        "date": "1617837186",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Grand Theft Auto 5 [RF][DVD1].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8616763628,
+        "date": "1617586686",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Grand Theft Auto 5 [RF][DVD2].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 7742697023,
+        "date": "1617586745",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "The Elder Scrolls V Skyrim [PAL][NTSCU][ENG].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 8365620775,
+        "date": "1617916877",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Fallout 3 GOTY [PAL][NTSCU][DVD1][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 7006462287,
+        "date": "1617562465",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Fallout 3 GOTY [PAL][NTSCU][DVD2][ENG].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6801363769,
+        "date": "1617562717",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Bioshock GOTY [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7047556037,
+        "date": "1617334274",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Bioshock GOTY [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7279086243,
+        "date": "1617334337",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Half-Life 2 The Orange Box [RF].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6826030944,
+        "date": "1617588532",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Portal 2 [RF].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 6569175396,
+        "date": "1617808548",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Batman Arkam City GOTY [RF] [DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 9000194003,
+        "date": "1617330373",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Batman Arkam City GOTY [RF] [DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 9000194003,
+        "date": "1617330636",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Forza Horizon [RF].rar",
+        "archive_identifier": "XBOX_360_2",
+        "size": 9000193947,
+        "date": "1617583283",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Left 4 Dead 2 [RF].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6515828131,
+        "date": "1617655479",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Borderlands 2 GOTY [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8069741137,
+        "date": "1617386089",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Borderlands 2 GOTY [RF][DVD2][DLC].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6473538893,
+        "date": "1617385838",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Dark Souls [NTSCU][NTSCJ].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8582764153,
+        "date": "1617456136",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Call of Duty 4 Modern Warfare [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6781655909,
+        "date": "1617395671",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Assassins Creed 2 GOTY [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8073122947,
+        "date": "1617327850",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Rock Band 3 [RF].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7133254572,
+        "date": "1617839548",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Halo Reach [RF][ENG].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6376258638,
+        "date": "1617629859",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Mass Effect [RF].zip",
+        "archive_identifier": "XBOX_360_3",
+        "size": 6345720824,
+        "date": "1617662266",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      }
+    ]
+  }
+}

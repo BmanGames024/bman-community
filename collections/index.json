@@ -1,8 +1,20 @@
 {
   "format": "bman-community-index",
   "version": 1,
-  "updated": "2026-12-06 00:58:39",
+  "updated": "2026-12-06 00:58:48",
   "collections": [
+    {
+      "id": "racing-garage-5fb8f8c6",
+      "name": "Racing Garage",
+      "description": "Sim, arcade and open-world racing: Forza, Forza Horizon, Burnout Paradise, Need for Speed, Project Gotham, DiRT, GRID and more.",
+      "games": 18,
+      "size": 138832161219,
+      "shared": "2026-12-06 00:58:46",
+      "updated": "2026-12-06 00:58:46",
+      "app_version": "1.87",
+      "themes": 0,
+      "gamerpics": 0
+    },
     {
       "id": "og-xbox-legends-02f6bb81",
       "name": "OG Xbox Legends",

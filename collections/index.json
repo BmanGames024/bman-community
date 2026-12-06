@@ -1,8 +1,20 @@
 {
   "format": "bman-community-index",
   "version": 1,
-  "updated": "2026-12-06 00:58:26",
+  "updated": "2026-12-06 00:58:32",
   "collections": [
+    {
+      "id": "lights-off-horror-on-360-914bad96",
+      "name": "Lights Off: Horror on 360",
+      "description": "Survival horror and scares for late nights: Dead Space, Alan Wake, Resident Evil, Condemned, F.E.A.R., Silent Hill, Alien Isolation and more.",
+      "games": 23,
+      "size": 170463449391,
+      "shared": "2026-12-06 00:58:31",
+      "updated": "2026-12-06 00:58:31",
+      "app_version": "1.87",
+      "themes": 0,
+      "gamerpics": 0
+    },
     {
       "id": "halo-complete-4fd37e34",
       "name": "Halo Complete",

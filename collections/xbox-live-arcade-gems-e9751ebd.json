@@ -1,0 +1,194 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.87",
+  "shared": "2026-12-06 00:59:03",
+  "collection": {
+    "name": "Xbox Live Arcade Gems",
+    "description": "Small downloads, big games: the best of Xbox Live Arcade, from Braid and Limbo to Castle Crashers, Shadow Complex and Geometry Wars.",
+    "created": "2026-12-06 00:56:49",
+    "updated": "2026-12-06 00:56:49",
+    "games": [
+      {
+        "name": "Braid.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 155950529,
+        "date": "1618353498",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Limbo.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 126729507,
+        "date": "1618356563",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Castle Crashers.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 151002283,
+        "date": "1618353599",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Shadow Complex.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 902169088,
+        "date": "1618378102",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Bastion.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 638325782,
+        "date": "1618353225",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Fez.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 295262728,
+        "date": "1618354454",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Trials HD.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 223586364,
+        "date": "1618379124",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Trials Evolution.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 1355623698,
+        "date": "1618379143",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Super Meat Boy.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 117144400,
+        "date": "1618378434",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Geometry Wars Evolved 2.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 43532500,
+        "date": "1618354709",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "PAC MAN CE DX.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 240422332,
+        "date": "1618377336",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Spelunky.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 170323723,
+        "date": "1618378369",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Mark of the Ninja.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 1677828604,
+        "date": "1618356930",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Outland.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 569443401,
+        "date": "1618377310",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Dust.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 640006581,
+        "date": "1618354359",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Rez HD.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 128788400,
+        "date": "1618377723",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Splosion Man.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 366125080,
+        "date": "1618378380",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "BattleBlock Theater.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 1285423099,
+        "date": "1618353310",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Ikaruga.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 53276896,
+        "date": "1618355810",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Banjo Kazooie.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 51741185,
+        "date": "1618353192",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      }
+    ]
+  }
+}

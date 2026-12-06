@@ -1,8 +1,20 @@
 {
   "format": "bman-community-index",
   "version": 1,
-  "updated": "2026-12-06 00:58:18",
+  "updated": "2026-12-06 00:58:26",
   "collections": [
+    {
+      "id": "halo-complete-4fd37e34",
+      "name": "Halo Complete",
+      "description": "Every Halo on the 360: Combat Evolved Anniversary, Halo 3, ODST, Reach, Halo 4, Halo Wars and Spartan Assault. All discs and English copies.",
+      "games": 9,
+      "size": 63166239217,
+      "shared": "2026-12-06 00:58:24",
+      "updated": "2026-12-06 00:58:24",
+      "app_version": "1.87",
+      "themes": 0,
+      "gamerpics": 0
+    },
     {
       "id": "gears-of-war-saga-7f5cc302",
       "name": "Gears of War Saga",

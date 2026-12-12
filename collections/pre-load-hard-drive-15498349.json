@@ -1,0 +1,329 @@
+{
+  "format": "bman-community-index",
+  "version": 1,
+  "app_version": "1.92",
+  "shared": "2026-12-11 22:10:57",
+  "collection": {
+    "name": "Pre Load Hard Drive",
+    "description": "games for a pre loaded hard drive",
+    "created": "2026-12-11 22:10:02",
+    "updated": "2026-12-11 22:10:37",
+    "games": [
+      {
+        "name": "Call Of Duty Black Ops 2 [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8526423108,
+        "date": "1617394053",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Call of Duty 4 Modern Warfare [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6781655909,
+        "date": "1617395671",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Call of Duty 5 World At War [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6672796534,
+        "date": "1617395941",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Call of Duty 6 Modern Warfare 2 [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7285814538,
+        "date": "1617396342",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Call of Duty 7 Black Ops [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7094514637,
+        "date": "1617396332",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Call of Duty 8 Modern Warfare 3 [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8600561229,
+        "date": "1617396821",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Call of Duty - Black Ops 2 (Zombies DLC for RGH).zip",
+        "archive_identifier": "Bman-Downloader-Extras",
+        "size": 8111899094,
+        "date": "1786400482",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": false
+      },
+      {
+        "name": "Minecraft Xbox 360 Edition.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 122210940,
+        "date": "1618357143",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Terraria XBOX360 Edition.rar",
+        "archive_identifier": "XBOX_360_XBLA",
+        "size": 35976406,
+        "date": "1618378547",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Half-Life 2 The Orange Box [RF].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6826030944,
+        "date": "1617588532",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Portal 2 [RF].zip",
+        "archive_identifier": "XBOX_360_4",
+        "size": 6569175396,
+        "date": "1617808548",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Portal 2 - Peer Review Downloadable Content (World) (Addon).zip",
+        "archive_identifier": "XBOX_360_DLC_3",
+        "size": 1400895977,
+        "date": "1618226303",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Portal_2.rar",
+        "archive_identifier": "XBOX_360_DLC_3",
+        "size": 1515629186,
+        "date": "1618226315",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Alan Wake [RF].rar",
+        "archive_identifier": "XBOX_360_1_OTHER",
+        "size": 6531506130,
+        "date": "1618140501",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "The Elder Scrolls V Skyrim LE [NTSCJ][DVD1].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7078648616,
+        "date": "1617916746",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "The Elder Scrolls V Skyrim LE [NTSCJ][DVD2].zip",
+        "archive_identifier": "XBOX_360_5",
+        "size": 7083463806,
+        "date": "1617916712",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Borderlands 2 GOTY [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8069741137,
+        "date": "1617386089",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Borderlands 2 GOTY [RF][DVD2][DLC].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6473538893,
+        "date": "1617385838",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Borderlands GOTY [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6782921382,
+        "date": "1617386423",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Borderlands GOTY [RF][DVD2][DLC].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6776023627,
+        "date": "1617386580",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Assassin’s Creed [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8069849091,
+        "date": "1617328447",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Assassins Creed 2 GOTY [RF].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 8073122947,
+        "date": "1617327850",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Assassins Creed III [RF] [DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 9000193989,
+        "date": "1617328583",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Assassins Creed IV Black Flag [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1_OTHER",
+        "size": 8376472969,
+        "date": "1618144338",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Bioshock 2 GOTY [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 6915532621,
+        "date": "1617334161",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Bioshock 2 GOTY [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7073182140,
+        "date": "1617334202",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Bioshock GOTY [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7047556037,
+        "date": "1617334274",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Bioshock GOTY [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 7279086243,
+        "date": "1617334337",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Bioshock Infinite Complete Edition [RF][DVD1].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 9000194036,
+        "date": "1617334916",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Bioshock Infinite Complete Edition [RF][DVD2].rar",
+        "archive_identifier": "XBOX_360_1",
+        "size": 9000194036,
+        "date": "1617334627",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      },
+      {
+        "name": "Grand Theft Auto IV Complete Edition [NTSCJ][DVD1].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6808558085,
+        "date": "1617586833",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Grand Theft Auto IV Complete Edition [NTSCJ][DVD2].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 6885406934,
+        "date": "1617586889",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Grand Theft Auto 5 [RF][DVD1].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 8616763628,
+        "date": "1617586686",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Grand Theft Auto 5 [RF][DVD2].zip",
+        "archive_identifier": "XBOX_360_2",
+        "size": 7742697023,
+        "date": "1617586745",
+        "source_type": "archive",
+        "allow_iso_conversion": true,
+        "content_source": false
+      },
+      {
+        "name": "Grand Theft Auto V - Collector's Edition Pack (World) (Addon).zip",
+        "archive_identifier": "XBOX_360_DLC_2",
+        "size": 9664,
+        "date": "1618173859",
+        "source_type": "archive",
+        "allow_iso_conversion": false,
+        "content_source": true
+      }
+    ]
+  }
+}
